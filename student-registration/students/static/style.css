@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+body {
+    background-color: #fff0f5;
+    background-image:
+        linear-gradient(90deg, #ffc2d455 50%, transparent 50%),
+        linear-gradient(#ffc2d455 50%, transparent 50%);
+    background-size: 40px 40px;
+    font-family: Arial, sans-serif;
+    color: #633b48;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: "Cherry Bomb One", cursive;
+    font-weight: 400;
+    font-size: 42px;
+    color: #e75480;
+    text-align: center;
+}
+
+form {
+    background: #fffafd;
+    padding: 30px;
+    border: 3px solid #ffb6c1;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px #e7548022;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 2px solid #ffc2d4;
+    border-radius: 12px;
+    background: #fff0f5;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #e75480;
+    margin: 8px;
+}
+
+button,
+a {
+    display: block;
+    background: #ff8fab;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 15px;
+    font-family: "Cherry Bomb One", cursive;
+    font-size: 22px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+}
+
+button:hover,
+a:hover {
+    background: #e75480;
+}
+
+.errorlist {
+    color: #c9184a;
+}
+
+p {
+    line-height: 1.6;
+}
